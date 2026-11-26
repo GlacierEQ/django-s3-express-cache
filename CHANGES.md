@@ -8,7 +8,8 @@ The following changes are not yet released, but are code complete:
 None yet
 
 ### Changes
-None yet
+- Add a PR template with an AI Disclosure section
+- Publish to PyPI with trusted publishing instead of an API token.
 
 ### Fixes
 None yet
